@@ -61,8 +61,6 @@ public readonly record struct Timestamp(long Nanoseconds) : IComparable<Timestam
     {
         if (nanoseconds >= NanosecondsPerSecond)
         {
-            //throw new ArgumentOutOfRangeException(
-                //nameof(nanoseconds), nanoseconds, "Must be less than one second (1,000,000,000).");
             // Must not throw exception.
             nanoseconds = (uint)NanosecondsPerSecond - 1;
         }
